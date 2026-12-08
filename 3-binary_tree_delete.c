@@ -8,21 +8,9 @@
  */
 void binary_tree_delete(binary_tree_t *tree)
 {
-	binary_tree_t *cursor;
-
 	if (tree == NULL)
 		return;
-	cursor = tree;
-	while (cursor->left != NULL || cursor->right != NULL)
-	{
-		if (cursor->left != NULL)
-			cursor = cursor->left;
-		else if (cursor->right != NULL)
-			cursor = cursor->right;
-	}
-	if (cursor->left == NULL && cursor->right == NULL)
-	{
-		free(cursor);
-	}
-	binary_tree_delete(tree);
+	binary_tree_delete(tree->left);
+	binary_tree_delete(tree->right);
+	free(tree);
 }
