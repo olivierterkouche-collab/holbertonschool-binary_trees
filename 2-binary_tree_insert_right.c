@@ -31,6 +31,6 @@ binary_tree_t *binary_tree_insert_right(binary_tree_t *parent, int value)
 	else
 		new->right = NULL;
 	parent->right = new;
-	new->right = NULL;
+	new->left = NULL;
 	return (new);
 }
