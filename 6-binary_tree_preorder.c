@@ -3,7 +3,7 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_preorder - goes trought a binary tree using pre order traversal
+ * binary_tree_preorder - goes throught a binary tree using pre order traversal
  * @tree: the tree we go trought
  * @func: the function we use on every node
  */
