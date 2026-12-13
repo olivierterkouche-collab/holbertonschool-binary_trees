@@ -14,25 +14,25 @@ int binary_tree_balance(const binary_tree_t *tree)
 
 	if (tree == NULL)
 		return (0);
-	bf = binary_tree_edge_height(tree->left) - binary_tree_edge_height(tree->right);
+	bf = binary_tree_ed_height(tree->left) - binary_tree_ed_height(tree->right);
 	return (bf);
 }
 
 /**
- * binary_tree_edge_height - computes the height of a tree counting edges
+ * binary_tree_ed_height - computes the height of a tree counting edges
  * @tree: pointer to the tree we compute the edges height of
  *
  * Return: Returns the edge height of the tree
  */
-size_t binary_tree_edge_height(const binary_tree_t *tree)
+size_t binary_tree_ed_height(const binary_tree_t *tree)
 {
 	int cl = 0;
 	int cr = 0;
 
 	if (tree == NULL)
 		return (0);
-	cl = binary_tree_edge_height(tree->left) + 1;
-	cr = binary_tree_edge_height(tree->right) + 1;
+	cl = binary_tree_ed_height(tree->left) + 1;
+	cr = binary_tree_ed_height(tree->right) + 1;
 	if (cl >= cr)
 		return (cl);
 	return (cr);
